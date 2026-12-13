@@ -1,3 +1,4 @@
+
 import "dotenv/config";
 import mysql from "mysql2/promise";
 
@@ -7,5 +8,11 @@ export const db = mysql.createPool({
     user: process.env.DB_USER,
     password: process.env.DB_PASSWORD,
     database: process.env.DB_NAME,
-    decimalNumbers: true // los precios llegan como número, no como texto
+
+    // Activar conexión segura cuando se utilice TiDB Cloud
+    ssl: process.env.DB_SSL === "true"
+        ? { minVersion: "TLSv1.2" }
+        : undefined,
+
+    decimalNumbers: true
 });
