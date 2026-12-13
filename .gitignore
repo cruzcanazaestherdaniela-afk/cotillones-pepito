@@ -24,3 +24,6 @@ cotillones_pepito.sql
 backend/crearAdmin.js
 backend/probar-correo.js
 backend/probarConexion.js
+
+# Página web guardada que no necesitamos subir
+frontend/public/IMG/pedidos/selfieuni.mhtml
