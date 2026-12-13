@@ -1,0 +1,71 @@
+/* Fondo general */
+body {
+    background-color: #f4f7fc;
+}
+
+/* Título principal */
+.swagger-ui .info .title {
+    color: #164b91;
+    font-weight: bold;
+}
+
+/* Descripción */
+.swagger-ui .info p {
+    color: #555;
+}
+
+/* Botón GET */
+.swagger-ui .opblock.opblock-get {
+    border-color: #4b91e8;
+    background: #edf5ff;
+}
+
+/* Botón POST */
+.swagger-ui .opblock.opblock-post {
+    border-color: #35a56b;
+    background: #edfff4;
+}
+
+/* Botón PATCH */
+.swagger-ui .opblock.opblock-patch {
+    border-color: #e8ad27;
+    background: #fff9e9;
+}
+
+/* Botón DELETE */
+.swagger-ui .opblock.opblock-delete {
+    border-color: #e05252;
+    background: #fff0f0;
+}
+
+/* Botones principales */
+.swagger-ui .btn.execute {
+    background-color: #164b91;
+    border-color: #164b91;
+    color: white;
+    border-radius: 6px;
+}
+
+/* Efecto al pasar el mouse */
+.swagger-ui .btn.execute:hover {
+    background-color: #10386e;
+}
+
+/* Botón Authorize */
+.swagger-ui .btn.authorize {
+    background-color: #5d42f5;
+    border-color: #5d42f5;
+    color: white;
+    border-radius: 6px;
+}
+
+/* Bordes de los apartados */
+.swagger-ui .opblock {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Encabezados de las secciones */
+.swagger-ui .opblock-tag {
+    color: #164b91;
+}
